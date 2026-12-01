@@ -8,3 +8,11 @@ print("First element:", marks[0])
 print("Fifth element:", marks[4])
 # last element
 print("Last element:", marks[-1])
+
+# 2. insert elements
+print("Before insertion:", marks)
+# at the end: O(1)
+marks.append(33)
+# at specific position: O(n)
+marks.insert(3, 70)
+print("After insertion:", marks)
