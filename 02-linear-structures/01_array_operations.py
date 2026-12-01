@@ -30,3 +30,11 @@ print("After deletion:", marks)
 print("Reversed list:", marks[::-1])
 # first 3 elements [start:end]
 print("First 3 elements:", marks[:3])
+
+# Operation | where | time complexity
+# read | any index | O(1)
+# insert | end | O(1)
+# insert | specific index | O(n)
+# delete | end | O(1)
+# delete | specific index | O(n)
+# slicing | any slice | O(k) where k is the size of the slice
