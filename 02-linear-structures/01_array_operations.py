@@ -16,3 +16,8 @@ marks.append(33)
 # at specific position: O(n)
 marks.insert(3, 70)
 print("After insertion:", marks)
+
+# 3. delete elements - always works for the last element
+print("Before deletion:", marks)
+marks.pop()
+print("After deletion:", marks)
