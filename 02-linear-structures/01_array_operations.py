@@ -13,7 +13,7 @@ print("Last element:", marks[-1])
 print("Before insertion:", marks)
 # at the end: O(1)
 marks.append(33)
-# at specific position: O(n)
+# at specific position by index: O(n)
 marks.insert(3, 70)
 print("After insertion:", marks)
 
@@ -21,6 +21,6 @@ print("After insertion:", marks)
 print("Before deletion:", marks)
 # at the end
 marks.pop()
-# at specific position
+# at specific position by index
 marks.pop(4)
 print("After deletion:", marks)
