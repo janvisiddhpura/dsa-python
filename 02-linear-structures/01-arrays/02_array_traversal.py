@@ -5,3 +5,7 @@ print("Traversing the array:")
 print("Using for loop:")
 for mark in marks:
     print(mark)
+
+print("\nTraversal using index:")
+for i in range(len(marks)):
+    print(f"Element at index {i}:", marks[i])
