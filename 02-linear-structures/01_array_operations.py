@@ -24,3 +24,9 @@ marks.pop()
 # at specific position by index
 marks.pop(4)
 print("After deletion:", marks)
+
+# 4. slicing
+# reverse the list [start:end:step]
+print("Reversed list:", marks[::-1])
+# first 3 elements [start:end]
+print("First 3 elements:", marks[:3])
