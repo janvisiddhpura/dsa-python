@@ -62,3 +62,24 @@ print("Output:", frequency_counting_counter(list22))
 list23 = ["Red", "Green", "Blue", "Red", "Green", "Red"]
 print("\nInput:", list23)
 print("Output:", frequency_counting_counter(list23))
+
+# method4: using collections.defaultdict = it takes O(n) time complexity and O(n) space complexity
+print("\nMethod4: Using collections.defaultdict")
+from collections import defaultdict
+def frequency_counting_defaultdict(lst):
+    freq_map = defaultdict(int)
+    for i in range(0, len(lst)):
+        freq_map[lst[i]] += 1
+    return dict(freq_map)
+
+list31 = [55, 44, 33, 22, 11, 55, 44, 33, 22, 11]
+print("\nInput:", list31)
+print("Output:", frequency_counting_defaultdict(list31))
+
+list32 = ['x', 'y', 'z', 'x', 'y', 'x']
+print("\nInput:", list32)
+print("Output:", frequency_counting_defaultdict(list32))
+
+list33 = ["Circle", "Square", "Triangle", "Circle", "Square", "Circle"]
+print("\nInput:", list33)
+print("Output:", frequency_counting_defaultdict(list33))
