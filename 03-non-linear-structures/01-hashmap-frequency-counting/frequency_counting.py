@@ -23,3 +23,24 @@ print("Output:", frequency_counting_dict(list2))
 list3 = ["Python", "Java", "C++", "Python", "Java"]
 print("\nInput:", list3)
 print("Output:", frequency_counting_dict(list3))
+
+# method2: using hashmap.get = it takes O(n) time complexity and O(n) space complexity
+print("\nMethod2: Using hashmap.get")
+def frequency_counting_hashmap(lst):
+    hash_map = {}
+    n = len(lst)
+    for i in range(0, n):
+        hash_map[lst[i]] = hash_map.get(lst[i], 0) + 1
+    return hash_map
+
+list11 = [12, 34, 56, 12, 34, 78, 90, 12]
+print("\nInput:", list11)
+print("Output:", frequency_counting_hashmap(list11))
+
+list12 = ['h', 'e', 'l', 'l', 'o', 'h']
+print("\nInput:", list12)
+print("Output:", frequency_counting_hashmap(list12))
+
+list13 = ["Apple", "Banana", "Orange", "Apple", "Banana"]
+print("\nInput:", list13)
+print("Output:", frequency_counting_hashmap(list13))
