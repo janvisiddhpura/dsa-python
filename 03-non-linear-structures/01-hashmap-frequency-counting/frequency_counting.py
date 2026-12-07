@@ -44,3 +44,21 @@ print("Output:", frequency_counting_hashmap(list12))
 list13 = ["Apple", "Banana", "Orange", "Apple", "Banana"]
 print("\nInput:", list13)
 print("Output:", frequency_counting_hashmap(list13))
+
+# method3: using collections.Counter = it takes O(n) time complexity and O(n) space complexity
+print("\nMethod3: Using collections.Counter")
+from collections import Counter
+def frequency_counting_counter(lst):    
+    return dict(Counter(lst))
+
+list21 = [90, 78, 56, 34, 12, 90, 78, 56, 34, 12]
+print("\nInput:", list21)
+print("Output:", frequency_counting_counter(list21))
+
+list22 = ['m', 'a', 'n', 'g', 'o', 'm', 'a', 'n', 'g', 'o']
+print("\nInput:", list22)
+print("Output:", frequency_counting_counter(list22))
+
+list23 = ["Red", "Green", "Blue", "Red", "Green", "Red"]
+print("\nInput:", list23)
+print("Output:", frequency_counting_counter(list23))
